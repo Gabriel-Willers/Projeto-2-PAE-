@@ -126,9 +126,3 @@ Em ambientes nos quais o comando `python` estiver configurado, ele pode ser util
 ## Uso de IA generativa
 
 Foi utilizado apoio do ChatGPT na elaboração e organização do código, na documentação e na explicação dos conceitos e resultados. A declaração de uso de IA deve acompanhar a entrega acadêmica, detalhando os objetivos de aprendizado e as dificuldades efetivamente encontradas pela equipe. O dashboard não utiliza IA generativa para realizar as classificações.
-
-## Integrantes
-
-- [Nome completo do integrante 1]
-- [Nome completo do integrante 2]
-- [Nome completo do integrante 3]
